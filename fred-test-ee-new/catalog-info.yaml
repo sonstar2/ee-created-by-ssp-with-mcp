@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: fred-test-ee-new
+  description: EE build by SSP with MCP and Network collections
+  tags:
+    - execution-environment
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/managed-by-location: github.com?repo=ee-created-by-ssp-with-mcp&owner=sonstar2
+    ansible.io/scm-provider: Github
+    backstage.io/source-template: template:default/togetherwithmcp
+spec:
+  type: execution-environment
+  owner: user:default/admin
+  lifecycle: production
